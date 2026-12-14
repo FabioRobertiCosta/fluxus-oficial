@@ -16,7 +16,7 @@
     <link rel="icon" href="./src/images/favicon-fluxus.jpg" type="image/jpeg" />
 
     <title>
-      Fluxus | Engenharia de Inteligência Operacional & Agentes de IA
+      Fluxus | Engenharia de Inteligência Operacional &amp; Agentes de IA
     </title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -228,6 +228,7 @@
           transparent
         );
         transition: all 0.6s;
+        pointer-events: none;
       }
       .btn-agile-glow:hover::before {
         left: 100%;
@@ -263,11 +264,7 @@
               src="./src/images/favicon-fluxus.jpg"
               alt="Logo Fluxus"
               class="w-full h-full object-cover scale-110"
-              onerror="
-                this.onerror = null;
-                this.src =
-                  'https://api.qrserver.com/v1/create-qr-code/?size=85x85&data=https://wa.me/5512982827603';
-              "
+              onerror="this.onerror=null; this.src='https://api.qrserver.com/v1/create-qr-code/?size=85x85&data=https://wa.me/5512982827603';"
             />
           </div>
           <span class="font-black text-2xl tracking-tight text-white uppercase"
@@ -295,6 +292,11 @@
             href="#ecossistema"
             class="font-black text-sm uppercase tracking-wider text-slate-200 hover:text-agileBlue transition"
             >Ecossistema</a
+          >
+          <a
+            href="#planos"
+            class="font-black text-sm uppercase tracking-wider text-agileAmber hover:text-amber-300 transition flex items-center gap-1"
+            ><span>💰</span> Planos</a
           >
           <a
             href="#lideranca"
@@ -340,6 +342,11 @@
           >Ecossistema</a
         >
         <a
+          href="#planos"
+          class="block font-black text-xl uppercase tracking-wide py-3 border-b border-slate-800 text-agileAmber"
+          >💰 Planos</a
+        >
+        <a
           href="#lideranca"
           class="block font-black text-xl uppercase tracking-wide py-3 border-b border-slate-800 text-white"
           >Liderança CTO</a
@@ -369,7 +376,7 @@
             <span
               class="bg-blue-500/10 text-blue-400 font-black text-xs uppercase px-4 py-1.5 rounded-full border border-blue-500/40 tracking-wider inline-flex items-center gap-1.5"
             >
-              ⚡ Motor n8n & LLM Agents
+              ⚡ Motor n8n &amp; LLM Agents
             </span>
           </div>
 
@@ -533,7 +540,7 @@
                   >100%</strong
                 >
                 <span class="text-[9px] font-black text-slate-400 uppercase"
-                  >Apoio ao RH & CRM</span
+                  >Apoio ao RH &amp; CRM</span
                 >
               </div>
             </div>
@@ -551,7 +558,7 @@
             <span
               class="bg-emerald-500/10 text-emerald-400 font-black text-xs uppercase px-5 py-2 rounded-full border border-emerald-500/40 tracking-widest inline-block badge-glow-infinito"
             >
-              🛡️ GARANTIA DE INFRAESTRUTURA & SEGURANÇA OPERACIONAL
+              🛡️ GARANTIA DE INFRAESTRUTURA &amp; SEGURANÇA OPERACIONAL
             </span>
             <h2
               class="font-serif font-black text-2xl sm:text-3xl lg:text-4xl uppercase tracking-wide text-white glow-left-right"
@@ -694,6 +701,8 @@
 
           <div class="grid md:grid-cols-3 gap-8 text-left">
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-impl-1')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-8 rounded-3xl space-y-4 hover:border-indigo-500 card-hover-effect shadow-xl group"
             >
@@ -721,6 +730,8 @@
             </div>
 
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-impl-2')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-8 rounded-3xl space-y-4 hover:border-amber-500 card-hover-effect shadow-xl group"
             >
@@ -749,6 +760,8 @@
             </div>
 
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-impl-3')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-8 rounded-3xl space-y-4 hover:border-emerald-500 card-hover-effect shadow-xl group"
             >
@@ -808,6 +821,8 @@
           <div class="grid md:grid-cols-3 gap-8 items-stretch">
             <!-- CARD 1 -->
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-repetitivo')"
               class="cursor-pointer bg-[#030712] border-2 border-slate-800 p-8 rounded-3xl flex flex-col justify-between card-hover-effect hover:border-agileBlue group relative overflow-hidden shadow-xl"
             >
@@ -841,6 +856,8 @@
 
             <!-- CARD 2 -->
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-valorizacao')"
               class="cursor-pointer bg-[#030712] border-2 border-slate-800 p-8 rounded-3xl flex flex-col justify-between card-hover-effect hover:border-agileAmber group relative overflow-hidden shadow-xl"
             >
@@ -874,6 +891,8 @@
 
             <!-- CARD 3 -->
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-banco-talentos')"
               class="cursor-pointer bg-[#030712] border-2 border-slate-800 p-8 rounded-3xl flex flex-col justify-between card-hover-effect hover:border-emerald-500 group relative overflow-hidden shadow-xl"
             >
@@ -935,6 +954,8 @@
 
           <div class="grid md:grid-cols-4 gap-6">
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-step-1')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-6 rounded-3xl space-y-3 hover:border-agileBlue card-hover-effect transition"
             >
@@ -951,12 +972,14 @@
               </div>
             </div>
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-step-2')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-6 rounded-3xl space-y-3 hover:border-agileBlue card-hover-effect transition"
             >
               <span class="text-2xl font-black text-agileBlue">02</span>
               <h3 class="font-black text-base text-white uppercase">
-                Triagem com IA & n8n
+                Triagem com IA &amp; n8n
               </h3>
               <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
                 Perguntas qualificatórias automatizadas para seu RH escolher de
@@ -967,6 +990,8 @@
               </div>
             </div>
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-step-3')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-6 rounded-3xl space-y-3 hover:border-agileBlue card-hover-effect transition"
             >
@@ -983,6 +1008,8 @@
               </div>
             </div>
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-step-4')"
               class="cursor-pointer bg-[#0b1322] border-2 border-slate-800 p-6 rounded-3xl space-y-3 hover:border-agileBlue card-hover-effect transition"
             >
@@ -1078,6 +1105,8 @@
 
             <!-- CARD 2: HOTELARIA -->
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-hotel')"
               class="cursor-pointer bg-[#0b1322] border-2 border-yellow-500/40 p-6 rounded-3xl space-y-5 hover:border-yellow-400 card-hover-effect shadow-xl flex flex-col justify-between"
             >
@@ -1102,6 +1131,7 @@
               </div>
               <div class="space-y-2 pt-2">
                 <button
+                  type="button"
                   class="w-full py-2.5 bg-yellow-600/20 text-yellow-300 font-black text-xs uppercase tracking-wider rounded-xl border border-yellow-500/40 hover:bg-yellow-600 hover:text-slate-950 transition"
                 >
                   Veja como Funciona 🔍
@@ -1111,6 +1141,8 @@
 
             <!-- CARD 3: GASTRONOMIA -->
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-ab')"
               class="cursor-pointer bg-[#0b1322] border-2 border-orange-500/40 p-6 rounded-3xl space-y-5 hover:border-orange-400 card-hover-effect shadow-xl flex flex-col justify-between"
             >
@@ -1121,7 +1153,7 @@
                   🍕
                 </div>
                 <h3 class="font-serif font-black text-xl text-white uppercase">
-                  Fluxus A&B
+                  Fluxus A&amp;B
                 </h3>
                 <p
                   class="text-[10px] font-bold text-orange-400 uppercase tracking-widest"
@@ -1135,6 +1167,7 @@
               </div>
               <div class="space-y-2 pt-2">
                 <button
+                  type="button"
                   class="w-full py-2.5 bg-orange-600/20 text-orange-300 font-black text-xs uppercase tracking-wider rounded-xl border border-orange-500/40 hover:bg-orange-600 hover:text-white transition"
                 >
                   Veja como Funciona 🔍
@@ -1144,6 +1177,8 @@
 
             <!-- CARD 4: CLÍNICAS & CONSULTÓRIOS -->
             <div
+              role="button"
+              tabindex="0"
               onclick="openModal('modal-go')"
               class="cursor-pointer bg-[#0b1322] border-2 border-emerald-500/40 p-6 rounded-3xl space-y-5 hover:border-emerald-400 card-hover-effect shadow-xl flex flex-col justify-between"
             >
@@ -1159,7 +1194,7 @@
                 <p
                   class="text-[10px] font-bold text-emerald-400 uppercase tracking-widest"
                 >
-                  Clínicas & Consultórios
+                  Clínicas &amp; Consultórios
                 </p>
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
                   Apoio para recepcionistas e secretárias, protocolos de conduta
@@ -1168,6 +1203,7 @@
               </div>
               <div class="space-y-2 pt-2">
                 <button
+                  type="button"
                   class="w-full py-2.5 bg-emerald-600/20 text-emerald-300 font-black text-xs uppercase tracking-wider rounded-xl border border-emerald-500/40 hover:bg-emerald-600 hover:text-slate-950 transition"
                 >
                   Veja como Funciona 🔍
@@ -1178,7 +1214,241 @@
         </div>
       </section>
 
-      <!-- 5. SEÇÃO DE LIDERANÇA TÉCNICA -->
+      <!-- 5. PLANOS E PREÇOS -->
+      <section
+        id="planos"
+        class="py-20 bg-[#050b16] border-t-2 border-slate-800"
+      >
+        <div class="w-full max-w-[1720px] mx-auto px-6 sm:px-12 lg:px-16">
+          <div class="text-center max-w-5xl mx-auto mb-14 space-y-3">
+            <span
+              class="bg-agileAmber/10 text-agileAmber font-black text-xs uppercase px-5 py-2 rounded-full border border-agileAmber/40 tracking-widest inline-block badge-glow-infinito"
+            >
+              💰 UM PLANO PARA CADA MOMENTO
+            </span>
+            <h2
+              class="font-serif font-black text-2xl sm:text-3xl lg:text-4xl uppercase tracking-wide text-white glow-right-left"
+            >
+              Escolha o Tamanho da Sua Escala
+            </h2>
+            <p
+              class="text-slate-300 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed"
+            >
+              Acelere suas vendas e automatize seus agendamentos e atendimentos
+              com robôs na WhatsApp Cloud API Oficial.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-8 items-stretch">
+            <!-- Plano Bronze -->
+            <div
+              class="p-8 bg-[#0b1322] border-2 border-slate-800 rounded-3xl shadow-xl flex flex-col justify-between hover:border-slate-700 transition"
+            >
+              <div>
+                <p
+                  class="text-xs font-black uppercase tracking-wider text-slate-400 mb-1"
+                >
+                  Ideal para Profissionais Liberais
+                </p>
+                <h3
+                  class="font-serif font-black text-2xl text-white uppercase mb-2"
+                >
+                  Bronze (Starter)
+                </h3>
+                <p class="text-slate-300 text-xs sm:text-sm mb-6 leading-relaxed">
+                  O robô básico de WhatsApp para tirar dúvidas recorrentes e
+                  encaminhar para seu agendamento padrão.
+                </p>
+
+                <div class="border-t border-slate-800 pt-4 mb-5 space-y-1">
+                  <span
+                    class="text-slate-400 text-[11px] uppercase font-bold block"
+                    >Taxa de Configuração única:</span
+                  >
+                  <span class="text-white font-black text-2xl block"
+                    >R$ 590,00</span
+                  >
+                  <span
+                    class="text-slate-400 text-[11px] uppercase font-bold block mt-3"
+                    >Mensalidade de Manutenção:</span
+                  >
+                  <span class="text-emerald-400 font-black text-3xl block"
+                    >R$ 149,00<span class="text-xs text-slate-300 font-normal"
+                      >/mês</span
+                    ></span
+                  >
+                </div>
+
+                <ul
+                  class="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-300 border-t border-slate-800 pt-4"
+                >
+                  <li>✓ Atendimento Automático 24/7</li>
+                  <li>✓ Resposta de FAQ e dúvidas</li>
+                  <li>✓ Encaminhamento para link de agendamento</li>
+                  <li>✓ Conexão com seu número atual</li>
+                  <li class="text-emerald-400 font-bold">
+                    🎁 BÔNUS: Acesso à Plataforma Scrum It!
+                  </li>
+                  <li class="text-emerald-400 font-bold">
+                    🎁 BÔNUS: Treinamento de Onboarding
+                  </li>
+                </ul>
+              </div>
+              <div class="mt-8">
+                <a
+                  href="https://wa.me/5512982827603?text=Olá,%20Fabio!%20Gostaria%20de%20ativar%20o%20Plano%20Bronze%20(Starter)%20da%20Fluxus."
+                  target="_blank"
+                  rel="noopener"
+                  class="block text-center w-full py-4 bg-slate-900 border border-slate-700 hover:border-agileBlue hover:bg-slate-800 transition text-xs font-black uppercase rounded-xl text-white"
+                >
+                  Ativar Starter ⚡
+                </a>
+              </div>
+            </div>
+
+            <!-- Plano Prata (Destaque) -->
+            <div
+              class="p-8 bg-[#0b1322] border-2 border-agileBlue rounded-3xl shadow-[0_0_35px_rgba(59,130,246,0.25)] flex flex-col justify-between transform lg:-translate-y-2 relative overflow-hidden"
+            >
+              <div
+                class="absolute top-0 right-0 bg-agileBlue text-white font-black text-[10px] uppercase px-4 py-1 rounded-bl-xl"
+              >
+                Mais Vendido
+              </div>
+              <div>
+                <p
+                  class="text-xs font-black uppercase tracking-wider text-agileBlue mb-1"
+                >
+                  Automação Completa de Horários
+                </p>
+                <h3
+                  class="font-serif font-black text-2xl text-white uppercase mb-2"
+                >
+                  Prata (Pro)
+                </h3>
+                <p class="text-slate-300 text-xs sm:text-sm mb-6 leading-relaxed">
+                  Sua IA integrada à sua agenda em tempo real. Consulta, reserva
+                  e cancela horários sozinho.
+                </p>
+
+                <div class="border-t border-slate-800 pt-4 mb-5 space-y-1">
+                  <span
+                    class="text-slate-400 text-[11px] uppercase font-bold block"
+                    >Taxa de Configuração única:</span
+                  >
+                  <span class="text-white font-black text-2xl block"
+                    >R$ 1.200,00</span
+                  >
+                  <span
+                    class="text-slate-400 text-[11px] uppercase font-bold block mt-3"
+                    >Mensalidade de Manutenção:</span
+                  >
+                  <span class="text-emerald-400 font-black text-3xl block"
+                    >R$ 290,00<span class="text-xs text-slate-300 font-normal"
+                      >/mês</span
+                    ></span
+                  >
+                </div>
+
+                <ul
+                  class="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-300 border-t border-slate-800 pt-4"
+                >
+                  <li>✓ Tudo do Plano Bronze</li>
+                  <li>✓ Integração Direta com Google Agenda</li>
+                  <li>✓ IA consulta e bloqueia horários livres</li>
+                  <li>✓ Lembrete automático de consulta</li>
+                  <li>✓ Relatório de agendamentos mensais</li>
+                  <li class="text-emerald-400 font-bold">
+                    🎁 BÔNUS: Acesso à Plataforma Scrum It!
+                  </li>
+                  <li class="text-emerald-400 font-bold">
+                    🎁 BÔNUS: Treinamento de Equipe Incluso
+                  </li>
+                </ul>
+              </div>
+              <div class="mt-8">
+                <a
+                  href="https://wa.me/5512982827603?text=Olá,%20Fabio!%20Gostaria%20de%20ativar%20o%20Plano%20Prata%20(Pro)%20da%20Fluxus."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-agile-glow block text-center w-full py-4 text-white text-xs font-black uppercase rounded-xl shadow-xl"
+                >
+                  Ativar Pro ⚡
+                </a>
+              </div>
+            </div>
+
+            <!-- Plano Ouro -->
+            <div
+              class="p-8 bg-[#0b1322] border-2 border-slate-800 rounded-3xl shadow-xl flex flex-col justify-between hover:border-slate-700 transition"
+            >
+              <div>
+                <p
+                  class="text-xs font-black uppercase tracking-wider text-slate-400 mb-1"
+                >
+                  Sua Marca Imbatível na Web
+                </p>
+                <h3
+                  class="font-serif font-black text-2xl text-white uppercase mb-2"
+                >
+                  Ouro (Unlimited)
+                </h3>
+                <p class="text-slate-300 text-xs sm:text-sm mb-6 leading-relaxed">
+                  A solução definitiva: Landing Page Premium de alta conversão +
+                  Robô Pro de agendamento integrado.
+                </p>
+
+                <div class="border-t border-slate-800 pt-4 mb-5 space-y-1">
+                  <span
+                    class="text-slate-400 text-[11px] uppercase font-bold block"
+                    >Taxa de Configuração única:</span
+                  >
+                  <span class="text-white font-black text-2xl block"
+                    >R$ 2.400,00</span
+                  >
+                  <span
+                    class="text-slate-400 text-[11px] uppercase font-bold block mt-3"
+                    >Mensalidade de Manutenção:</span
+                  >
+                  <span class="text-emerald-400 font-black text-3xl block"
+                    >R$ 450,00<span class="text-xs text-slate-300 font-normal"
+                      >/mês</span
+                    ></span
+                  >
+                </div>
+
+                <ul
+                  class="space-y-2.5 text-xs sm:text-sm font-semibold text-slate-300 border-t border-slate-800 pt-4"
+                >
+                  <li>✓ Tudo do Plano Prata</li>
+                  <li>✓ Desenvolvimento de 1 Landing Page</li>
+                  <li>✓ Hospedagem integrada no GitHub</li>
+                  <li>✓ Otimização de SEO (aparece no Google)</li>
+                  <li>✓ Script de pixel para anúncios (Facebook/Google)</li>
+                  <li class="text-emerald-400 font-bold">
+                    🎁 BÔNUS: Acesso à Plataforma Scrum It!
+                  </li>
+                  <li class="text-emerald-400 font-bold">
+                    🎁 BÔNUS: Treinamento Completo e NFSe
+                  </li>
+                </ul>
+              </div>
+              <div class="mt-8">
+                <a
+                  href="https://wa.me/5512982827603?text=Olá,%20Fabio!%20Gostaria%20de%20ativar%20o%20Plano%20Ouro%20(Unlimited)%20da%20Fluxus."
+                  target="_blank"
+                  rel="noopener"
+                  class="block text-center w-full py-4 bg-slate-900 border border-slate-700 hover:border-agileAmber hover:bg-slate-800 transition text-xs font-black uppercase rounded-xl text-white"
+                >
+                  Ativar Unlimited ⚡
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SEÇÃO DE LIDERANÇA TÉCNICA -->
       <section
         id="lideranca"
         class="py-16 bg-[#030712] border-t-2 border-slate-800"
@@ -1191,7 +1461,7 @@
               <span
                 class="bg-agileBlue/10 text-agileBlue font-black text-xs uppercase px-5 py-2 rounded-full border border-agileBlue/40 tracking-widest inline-block badge-glow-infinito"
               >
-                👨‍💼 LIDERANÇA TÉCNICA & ENGENHARIA DE INTELIGÊNCIA OPERACIONAL
+                👨‍💼 LIDERANÇA TÉCNICA &amp; ENGENHARIA DE INTELIGÊNCIA OPERACIONAL
               </span>
               <h2
                 class="font-serif font-black text-2xl sm:text-3xl lg:text-4xl uppercase text-white leading-tight glow-center-out"
@@ -1204,12 +1474,12 @@
                   >Fabio Roberti Costa - CTO, Lead Vibe Coder, Scrum Master e
                   Arquiteto de Soluções</strong
                 >, a Fluxus combina mais de 30 anos de experiência real em
-                gestão e liderança de equipe em A&B, Hotelaria e Varejo com a
+                gestão e liderança de equipe em A&amp;B, Hotelaria e Varejo com a
                 velocidade do Vibe Coding e a orquestração de backend via n8n.
               </p>
               <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
                 Entregamos engenharia prática na WhatsApp Cloud API Oficial da
-                Meta e CRMs, permitando que a sua empresa cuide com excelência
+                Meta e CRMs, permitindo que a sua empresa cuide com excelência
                 do seu cliente interno e escale operações com total
                 estabilidade.
               </p>
@@ -1235,19 +1505,19 @@
                 <p
                   class="text-xs font-bold text-agileAmber uppercase tracking-wider"
                 >
-                  Founder, CTO & Lead Vibe Coder
+                  Founder, CTO &amp; Lead Vibe Coder
                 </p>
                 <p class="text-[11px] text-slate-400 mt-1">
-                  Arquiteto de Soluções Ágeis, PSM I & AI Engineer
+                  Arquiteto de Soluções Ágeis, PSM I &amp; AI Engineer
                 </p>
               </div>
 
               <div
                 class="pt-2 border-t border-slate-800 text-xs text-slate-300 space-y-1 text-left"
               >
-                <p>✔ Ex-Gerente Geral Multi-Unidades (EUA & Brasil)</p>
-                <p>✔ Especialista em n8n, OpenAI & WhatsApp Cloud API</p>
-                <p>✔ Prototipagem Ágil via Vibe Coding & Tailwind CSS</p>
+                <p>✔ Ex-Gerente Geral Multi-Unidades (EUA &amp; Brasil)</p>
+                <p>✔ Especialista em n8n, OpenAI &amp; WhatsApp Cloud API</p>
+                <p>✔ Prototipagem Ágil via Vibe Coding &amp; Tailwind CSS</p>
               </div>
             </div>
           </div>
@@ -1279,6 +1549,7 @@
           <li>Aprovação rápida e direta no celular.</li>
         </ul>
         <button
+          type="button"
           onclick="closeModal('modal-impl-1')"
           class="w-full py-3 bg-indigo-600 text-white font-bold rounded-xl text-xs uppercase"
         >
@@ -1308,6 +1579,7 @@
           <li>Relatórios resumidos enviados diretamente ao proprietário.</li>
         </ul>
         <button
+          type="button"
           onclick="closeModal('modal-impl-2')"
           class="w-full py-3 bg-amber-500 text-slate-950 font-bold rounded-xl text-xs uppercase"
         >
@@ -1337,6 +1609,7 @@
           <li>Engajamento imediato dos novos e antigos colaboradores.</li>
         </ul>
         <button
+          type="button"
           onclick="closeModal('modal-impl-3')"
           class="w-full py-3 bg-emerald-500 text-slate-950 font-bold rounded-xl text-xs uppercase"
         >
@@ -1362,6 +1635,7 @@
           integração direta no seu CRM.
         </p>
         <button
+          type="button"
           onclick="closeModal('modal-step-1')"
           class="w-full py-3 bg-agileBlue text-white font-bold rounded-xl text-xs uppercase"
         >
@@ -1378,7 +1652,7 @@
         class="bg-[#0b1322] border-2 border-agileBlue rounded-3xl max-w-xl w-full p-6 space-y-4 text-white"
       >
         <h3 class="font-serif font-black text-xl text-agileBlue uppercase">
-          02. Triagem com IA & n8n
+          02. Triagem com IA &amp; n8n
         </h3>
         <p class="text-xs text-slate-300">
           O Agente de IA no n8n faz as perguntas certas antes de repassar os
@@ -1386,6 +1660,7 @@
           localização.
         </p>
         <button
+          type="button"
           onclick="closeModal('modal-step-2')"
           class="w-full py-3 bg-agileBlue text-white font-bold rounded-xl text-xs uppercase"
         >
@@ -1410,6 +1685,7 @@
           dia 1.
         </p>
         <button
+          type="button"
           onclick="closeModal('modal-step-3')"
           class="w-full py-3 bg-agileBlue text-white font-bold rounded-xl text-xs uppercase"
         >
@@ -1433,6 +1709,7 @@
           toda a equipe siga exatamente o mesmo padrão de excelência.
         </p>
         <button
+          type="button"
           onclick="closeModal('modal-step-4')"
           class="w-full py-3 bg-agileBlue text-white font-bold rounded-xl text-xs uppercase"
         >
@@ -1456,6 +1733,7 @@
             Como Funciona a Atualização do Conteúdo?
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-repetitivo')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1499,6 +1777,7 @@
           </p>
         </div>
         <button
+          type="button"
           onclick="closeModal('modal-repetitivo')"
           class="w-full py-4 bg-agileBlue text-white font-black uppercase rounded-xl hover:bg-blue-600 transition"
         >
@@ -1521,6 +1800,7 @@
             Ações Práticas de Valorização
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-valorizacao')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1561,6 +1841,7 @@
           </div>
         </div>
         <button
+          type="button"
           onclick="closeModal('modal-valorizacao')"
           class="w-full py-4 bg-agileAmber text-slate-950 font-black uppercase rounded-xl hover:bg-amber-400 transition"
         >
@@ -1583,6 +1864,7 @@
             Tecnologia para Captação de Talentos
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-banco-talentos')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1613,6 +1895,7 @@
           </ul>
         </div>
         <button
+          type="button"
           onclick="closeModal('modal-banco-talentos')"
           class="w-full py-4 bg-emerald-500 text-slate-950 font-black uppercase rounded-xl hover:bg-emerald-400 transition"
         >
@@ -1636,6 +1919,7 @@
             Fluxus RH
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-rh')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1685,6 +1969,7 @@
         <a
           href="https://wa.me/5512982827603?text=Olá!%20Quero%20saber%20mais%20sobre%20os%20planos%20do%20Fluxus%20RH."
           target="_blank"
+          rel="noopener"
           class="block text-center w-full py-4 bg-indigo-600 text-white font-black uppercase rounded-xl hover:bg-indigo-500 transition"
           >Consultar no WhatsApp ⚡</a
         >
@@ -1705,6 +1990,7 @@
             Fluxus Hotel
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-hotel')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1746,6 +2032,7 @@
         <a
           href="https://wa.me/5512982827603?text=Olá!%20Quero%20saber%20mais%20sobre%20os%20planos%20do%20Fluxus%20Hotel."
           target="_blank"
+          rel="noopener"
           class="block text-center w-full py-4 bg-yellow-500 text-slate-950 font-black uppercase rounded-xl hover:bg-yellow-400 transition"
           >Consultar no WhatsApp ⚡</a
         >
@@ -1763,9 +2050,10 @@
           class="flex justify-between items-center border-b border-slate-800 pb-4"
         >
           <h3 class="font-serif font-black text-xl text-orange-400 uppercase">
-            Fluxus A&B
+            Fluxus A&amp;B
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-ab')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1809,6 +2097,7 @@
         <a
           href="https://wa.me/5512982827603?text=Olá!%20Quero%20saber%20mais%20sobre%20os%20planos%20do%20Fluxus%20A%26B."
           target="_blank"
+          rel="noopener"
           class="block text-center w-full py-4 bg-orange-600 text-white font-black uppercase rounded-xl hover:bg-orange-500 transition"
           >Consultar no WhatsApp ⚡</a
         >
@@ -1829,6 +2118,7 @@
             Fluxus GO
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-go')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1868,6 +2158,7 @@
         <a
           href="https://wa.me/5512982827603?text=Olá!%20Quero%20saber%20mais%20sobre%20os%20planos%20do%20Fluxus%20GO."
           target="_blank"
+          rel="noopener"
           class="block text-center w-full py-4 bg-emerald-500 text-slate-950 font-black uppercase rounded-xl hover:bg-emerald-400 transition"
           >Consultar no WhatsApp ⚡</a
         >
@@ -1886,9 +2177,10 @@
           class="flex justify-between items-center border-b border-slate-800 pb-4"
         >
           <h3 class="font-serif font-black text-xl text-slate-200 uppercase">
-            Política de Privacidade & Avisos Legais
+            Política de Privacidade &amp; Avisos Legais
           </h3>
           <button
+            type="button"
             onclick="closeModal('modal-privacidade')"
             class="text-slate-400 hover:text-white font-black text-2xl"
           >
@@ -1897,7 +2189,7 @@
         </div>
         <div class="space-y-4 text-xs sm:text-sm text-slate-300 text-left">
           <h4 class="font-bold text-white uppercase text-xs tracking-wider">
-            1. Proteção de Dados e LGPD
+            01. Proteção de Dados e LGPD
           </h4>
           <p class="text-xs leading-relaxed">
             A <strong>FLUXUS TECNOLOGIA DA INFORMAÇÃO</strong> (CNPJ
@@ -1911,7 +2203,7 @@
           </p>
 
           <h4 class="font-bold text-white uppercase text-xs tracking-wider">
-            2. Isenção de Vínculo com a Meta Inc. (Disclaimer)
+            02. Isenção de Vínculo com a Meta Inc. (Disclaimer)
           </h4>
           <p class="text-xs leading-relaxed">
             Este site e as soluções de software desenvolvidas pela Fluxus
@@ -1927,7 +2219,7 @@
           </p>
 
           <h4 class="font-bold text-white uppercase text-xs tracking-wider">
-            3. Governança e Infraestrutura de Dados
+            03. Governança e Infraestrutura de Dados
           </h4>
           <p class="text-xs leading-relaxed">
             Garantimos o isolamento das informações tratadas por meio de
@@ -1938,6 +2230,7 @@
           </p>
         </div>
         <button
+          type="button"
           onclick="closeModal('modal-privacidade')"
           class="w-full py-4 bg-slate-800 text-white font-black uppercase rounded-xl hover:bg-slate-700 transition"
         >
@@ -2002,11 +2295,7 @@
                   object-fit: cover;
                   transform: scale(1.1);
                 "
-                onerror="
-                  this.onerror = null;
-                  this.src =
-                    'https://api.qrserver.com/v1/create-qr-code/?size=85x85&data=https://wa.me/5512982827603';
-                "
+                onerror="this.onerror=null; this.src='https://api.qrserver.com/v1/create-qr-code/?size=85x85&data=https://wa.me/5512982827603';"
               />
             </div>
             <span
@@ -2099,6 +2388,7 @@
             </div>
           </div>
           <button
+            type="button"
             onclick="openModal('modal-privacidade')"
             style="
               font-size: 0.75rem;
@@ -2110,7 +2400,7 @@
               margin-top: 4px;
             "
           >
-            Política de Privacidade & Isenção Meta (Disclaimer)
+            Política de Privacidade &amp; Isenção Meta (Disclaimer)
           </button>
         </div>
 
@@ -2163,25 +2453,55 @@
         "
       >
         © 2026 Fluxus. Todos os direitos reservados. Engenharia de Inteligência
-        Operacional & Soluções Ágeis.
+        Operacional &amp; Soluções Ágeis.
       </div>
     </footer>
 
     <script>
-      const menuBtn = document.getElementById("hamburger-menu");
-      const mobileMenu = document.getElementById("mobile-menu");
-      menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("hamburger-menu");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        if (menuBtn && mobileMenu) {
+          menuBtn.addEventListener("click", function () {
+            mobileMenu.classList.toggle("hidden");
+          });
+        }
+
+        // Fecha qualquer modal ao clicar no fundo escuro (backdrop)
+        document.querySelectorAll(".modal-backdrop").forEach(function (modal) {
+          modal.addEventListener("click", function (event) {
+            if (event.target === modal) {
+              modal.classList.add("hidden");
+            }
+          });
+        });
+
+        // Fecha modais abertos ao pressionar a tecla ESC
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            document
+              .querySelectorAll(".modal-backdrop:not(.hidden)")
+              .forEach(function (modal) {
+                modal.classList.add("hidden");
+              });
+          }
+        });
       });
 
-      function openModal(id) {
+      window.openModal = function (id) {
         const el = document.getElementById(id);
-        if (el) el.classList.remove("hidden");
-      }
-      function closeModal(id) {
+        if (el) {
+          el.classList.remove("hidden");
+        }
+      };
+
+      window.closeModal = function (id) {
         const el = document.getElementById(id);
-        if (el) el.classList.add("hidden");
-      }
+        if (el) {
+          el.classList.add("hidden");
+        }
+      };
     </script>
   </body>
 </html>
